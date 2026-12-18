@@ -19,8 +19,8 @@
     "clean": "rimraf dist src/generated"
   },
   "devDependencies": {
-    "@openapitools/openapi-generator-cli": "2.42.2",
-    "rimraf": "^6.1.4",
+    "@openapitools/openapi-generator-cli": "2.44.1",
+    "rimraf": "^6.1.5",
     "typescript": "~7.0.2"
   }
 }
