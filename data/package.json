@@ -10,11 +10,11 @@
     "build:image-sheet": "tsx scripts/generate-spritesheet.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "^26.6.12",
     "chokidar-cli": "^3.0.0",
-    "sharp": "^0.35.5",
-    "tsx": "^4.23.15",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.16",
     "xlsx": "^0.18.5",
     "zod": "^4.6.7"
   }
